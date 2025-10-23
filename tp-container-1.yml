@@ -1,0 +1,6 @@
+services:
+  bdd:
+    image: postgres:latest
+    environment:
+      POSTGRES_PASSWORD: password
+      POSGRES_DB: tpdocker
