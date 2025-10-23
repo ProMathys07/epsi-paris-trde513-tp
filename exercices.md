@@ -31,3 +31,9 @@ Exemple de configuration portainer non valide pour gérer un environnement local
 ```bash
 docker run -d -p 8181:8000 -p 9443:9443 --name portainer --restart=always -v portainer_data:/data portainer/portainer-ce:lts
 ```
+
+Pour créer une stack qui reprend la définition du container de base de données postgres identique.
+
+```bash
+docker compose -f tp-container-1.yml up -d
+```
